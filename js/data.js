@@ -143,9 +143,7 @@ const DATA = [
           "PIC & CADANGAN TIAP FITUR",
           [
             "Supaya nggak bertumpu di saya",
-            "PIC ikut membuat video fiturnya",
-            "Panduan singkat untuk 6 fitur utama",
-            "Target selesai Juni"
+            "PIC ikut membuat video fiturnya"
           ]
         ],
         [
@@ -153,44 +151,6 @@ const DATA = [
           [
             "Video alur pendaftaran sampai sertifikat selesai lebih dulu",
             "Tiap video dibagikan maksimal 1 minggu setelah jadi"
-          ]
-        ]
-      ],
-      0
-    ],
-    [
-      "EXECUTE",
-      [
-        [
-          "ONE DAY ONE TIPS",
-          [
-            "Tiap hari kerja, mulai 4 Januari",
-            "Satu tips atau kabar perubahan sistem"
-          ]
-        ],
-        [
-          "SESI BERBAGI TIAP BULAN",
-          [
-            "Mulai Februari, di luar minggu event"
-          ]
-        ]
-      ],
-      0
-    ],
-    [
-      "EXECUTE",
-      [
-        [
-          "TIM EVENT MINIMAL 2 ORANG",
-          [
-            "Print dan gladi dibagi sejak awal"
-          ]
-        ],
-        [
-          "CARA UKUR",
-          [
-            "Minimal 20 tips per bulan",
-            "Dicek tiap bulan, bulan ke-3 dan ke-6"
           ]
         ]
       ],
