@@ -118,13 +118,6 @@ const DATA = [
           ]
         ],
         [
-          "PELATIHAN PRODUK TIAP MINGGU",
-          [
-            "Dashboard dan produk lainnya",
-            "Satu materi dan daftar hadir tiap sesi"
-          ]
-        ],
-        [
           "SESI BERBAGI TIAP BULAN",
           [
             "Mulai Februari, di luar minggu event"
