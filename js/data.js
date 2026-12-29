@@ -111,6 +111,57 @@ const DATA = [
       "EXECUTE",
       [
         [
+          "BUAT VIDEO TUTORIAL (PRIORITAS)",
+          [
+            "Fitur penting dulu, end-to-end:",
+            "Pendaftaran, pembayaran, dan rekap data",
+            "Penjurian dan rekap nilai",
+            "Pembuatan dan publikasi sertifikat peserta, juri, dan lainnya"
+          ]
+        ],
+        [
+          "SIMPAN DI SATU TEMPAT",
+          [
+            "Video, tutorial, dan teks broadcast",
+            "Tim admin tinggal buka dan bagikan"
+          ]
+        ],
+        [
+          "SOSIALISASI",
+          [
+            "Video baru langsung dibagikan ke tim, juri, dan peserta",
+            "Perubahan sistem dikabarkan sebelum dipakai"
+          ]
+        ]
+      ],
+      0
+    ],
+    [
+      "EXECUTE",
+      [
+        [
+          "PIC & CADANGAN TIAP FITUR",
+          [
+            "Supaya nggak bertumpu di saya",
+            "PIC ikut membuat video fiturnya",
+            "Panduan singkat untuk 6 fitur utama",
+            "Target selesai Juni"
+          ]
+        ],
+        [
+          "TARGET",
+          [
+            "Video alur pendaftaran sampai sertifikat selesai lebih dulu",
+            "Tiap video dibagikan maksimal 1 minggu setelah jadi"
+          ]
+        ]
+      ],
+      0
+    ],
+    [
+      "EXECUTE",
+      [
+        [
           "ONE DAY ONE TIPS",
           [
             "Tiap hari kerja, mulai 4 Januari",
@@ -129,13 +180,6 @@ const DATA = [
     [
       "EXECUTE",
       [
-        [
-          "PIC & CADANGAN TIAP FITUR",
-          [
-            "Panduan singkat untuk 6 fitur utama",
-            "Target selesai Juni"
-          ]
-        ],
         [
           "TIM EVENT MINIMAL 2 ORANG",
           [
